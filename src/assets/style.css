@@ -96,7 +96,6 @@ h1, h2, h3, h4, p { margin: 0; }
 .legend { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: var(--muted); }
 .people-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
 .person { display: flex; align-items: center; gap: 14px; padding: 16px; border: 1px solid var(--line); border-radius: 12px; }
-.avatar { width: 48px; height: 48px; flex: none; display: block; }
 .person-name { font-weight: 600; }
 .person-topic { font-size: 14px; color: var(--muted); }
 .badge { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--student-tint); color: var(--student); font-size: 12px; font-weight: 600; }
