@@ -40,8 +40,9 @@ students:
     topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
   - name: "Ömer Said Yılmaz"
     type: URP
-    topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi (TÜBİTAK 2209-A)", en: "Optical irrigation water quality sensing (TÜBİTAK 2209-A)" }
-
+    topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi", en: "Optical irrigation water quality sensing" }
+    note: "TÜBİTAK 2209-A"
+ 
 alumni:
   - name: "Batuhan Can"
     type: SDP
