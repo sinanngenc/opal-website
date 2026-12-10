@@ -112,7 +112,7 @@
       <div class="people-grid">
         {%- for p in people.students | bySurname %}
         <div class="person">
-          <div class="avatar" aria-hidden="true">{{ p.name | initials }}</div>
+          <img class="avatar" src="{{ root }}assets/img/member-active.png" alt="" width="48" height="48">
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
@@ -129,7 +129,7 @@
       <div class="people-grid">
         {%- for p in people.alumni | bySurname %}
         <div class="person is-alumni">
-          <div class="avatar" aria-hidden="true">{{ p.name | initials }}</div>
+          <img class="avatar" src="{{ root }}assets/img/member-alumni.png" alt="" width="48" height="48">
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
