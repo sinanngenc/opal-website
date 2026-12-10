@@ -1,0 +1,26 @@
+# Seçilmiş makaleler. Yıla göre otomatik sıralanır (en yeni en üstte).
+# Başlık, yazarlar ve dergi bilgisi iki dilde de aynı gösterilir.
+
+- year: 2027
+  title: "Suppression of sedimentation in polystyrene microsphere suspensions via femtosecond laser irradiation"
+  authors: "H. Moazzamia, I. H. Tan, A. Bek, S. Genc"
+  venue: "Optics & Laser Technology 207, 117258"
+  doi: "10.1016/j.optlastec.2026.117258"
+
+- year: 2026
+  title: "Disorder-engineered hybrid plasmonic cavities for emission control of defects in hBN"
+  authors: "S. Genc, O. Yücel, F. Ağlarcı, C. Rodriguez-Fernandez, A. Yilmaz, H. Caglayan, S. Ateş, A. Bek"
+  venue: "ACS Photonics 13(4), 937–948"
+  doi: "10.1021/acsphotonics.5c02063"
+
+- year: 2024
+  title: "Size, material type, and concentration estimation for micro-particles in liquid samples"
+  authors: "S. Genc, T. Erdem, K. İçöz"
+  venue: "Sensors and Actuators A: Physical 370, 115265"
+  doi: "10.1016/j.sna.2024.115265"
+
+- year: 2023
+  title: "Numerical analysis and experimental verification of optical scattering from microplastics"
+  authors: "S. Genc, K. İçöz, T. Erdem"
+  venue: "Royal Society Open Science 10(8), 230586"
+  doi: "10.1098/rsos.230586"

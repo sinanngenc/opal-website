@@ -1,0 +1,66 @@
+# Ekip bilgileri.
+# Öğrenci ve mezunlar soyadına göre otomatik sıralanır; baş harfler isimden otomatik üretilir.
+# "type": URP (Lisans Araştırma Projesi) ya da SDP (Bitirme Projesi).
+# Öğrenci mezun olunca kaydını "students" listesinden "alumni" listesine taşımanız yeterli.
+
+pi:
+  name: "Dr. Sinan Genc"
+  photo: "assets/img/sinan-genc.jpg"
+  affiliation:
+    tr: "Elektrik-Elektronik Mühendisliği Bölümü, Abdullah Gül Üniversitesi"
+    en: "Department of Electrical and Electronics Engineering, Abdullah Gül University"
+  role:
+    tr: "IEEE Photonics Society Kıdemli Üyesi ve İnsani Teknoloji Temsilcisi"
+    en: "IEEE Photonics Society Senior Member and Humanitarian Technology Representative"
+  bio:
+    tr: "Dr. Sinan Genc, Abdullah Gül Üniversitesi Elektrik-Elektronik Mühendisliği Bölümü'nde OPAL'ı yürütmektedir. Doktorasını 2023'te AGÜ'de, sıvı örneklerdeki mikroplastiklerin karakterizasyonu için optik sensörler üzerine tamamladı. Ardından ODTÜ Fizik Bölümü'ndeki Çevresel Fotonik Araştırma Grubu'nda doktora sonrası araştırmacı olarak çalıştı. Araştırmaları, mikroparçacıkları tanımlamak ve karakterize etmek için açısal ışık saçılması, plazmonik ve makine öğrenmesini bir araya getiriyor."
+    en: "Dr. Sinan Genc leads OPAL in the Department of Electrical and Electronics Engineering at Abdullah Gül University. He received his Ph.D. from AGÜ in 2023, working on optical sensors for characterizing microplastics in liquid samples, and then joined the Environmental Photonics group at the METU Department of Physics as a postdoctoral researcher. His research brings together angular light scattering, plasmonics and machine learning to identify and characterize microparticles."
+
+students:
+  - name: "Nazlıcan Çelik"
+    type: URP
+    topic: { tr: "Lumerical benzetimleri, görüntü işleme, ışık tabanlı sensörler", en: "Lumerical simulations, image processing, light-based sensors" }
+  - name: "Ceren Nur Karabulutlu"
+    type: URP
+    topic: { tr: "Ticari meyve sularında iki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures in commercial juice" }
+  - name: "Hatice Keskinoğlu"
+    type: URP
+    topic: { tr: "Ultra yüksek kaliteli ekran uygulamaları için sinyal işleme", en: "Signal processing for ultra-high-quality display applications" }
+  - name: "Zeynep Su Semiz"
+    type: URP
+    topic: { tr: "Suda iki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures in water" }
+  - name: "Arda Şimşek"
+    type: SDP
+    topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
+  - name: "Beyza Yıldırım"
+    type: SDP
+    topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
+  - name: "Esra Yıldırım"
+    type: SDP
+    topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
+  - name: "Ömer Said Yılmaz"
+    type: URP
+    topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi (TÜBİTAK 2209-A)", en: "Optical irrigation water quality sensing (TÜBİTAK 2209-A)" }
+
+alumni:
+  - name: "Batuhan Can"
+    type: SDP
+    topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
+  - name: "Halit Gök"
+    type: URP
+    topic: { tr: "2B mikroskop görüntülerinden 3B görüntü oluşturma", en: "3D image reconstruction from 2D microscope images" }
+  - name: "Sude Nur Görez"
+    type: URP
+    topic: { tr: "Görüntü işleme, örüntü tanıma", en: "Image processing, pattern recognition" }
+  - name: "İbrahim Hançer"
+    type: SDP
+    topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
+  - name: "Esma Nur Karadağ"
+    type: SDP
+    topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
+
+collaborators:
+  - tr: "Prof. Dr. Alpan Bek, Çevresel Fotonik Araştırma Grubu, Fizik Bölümü, ODTÜ"
+    en: "Prof. Alpan Bek, Environmental Photonics group, Department of Physics, METU"
+  - tr: "Doç. Dr. Talat Özden, Güneş Enerjisi Uygulama ve Araştırma Merkezi (GÜNAM), ODTÜ"
+    en: "Assoc. Prof. Talat Özden, Center for Solar Energy Research and Applications (GÜNAM), METU"

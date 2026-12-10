@@ -1,0 +1,28 @@
+# Ana sayfadaki kayan görseller, gösterim sırasıyla.
+# Yeni görseli src/assets/img/ klasörüne koyup buraya ekleyin.
+# En iyi sonuç için yaklaşık 3:2 oranında (ör. 1500×1000) görsel kullanın.
+
+- image: "assets/img/lab-setup.jpg"
+  alt:
+    tr: "Laboratuvardaki açısal ışık saçılması düzeneği: yeşil lazer bir küvetten geçerek ekranda saçılma deseni oluşturuyor"
+    en: "Angular light scattering setup in the lab: a green laser passes through a cuvette and casts a scattering pattern on a screen"
+
+- image: "assets/img/vials.jpg"
+  alt:
+    tr: "Optik masa üzerinde artan konsantrasyonlarda mikroparçacık süspansiyonu içeren etiketli numune şişeleri"
+    en: "A row of labeled sample vials with microparticle suspensions at increasing concentrations on an optical table"
+
+- image: "assets/img/fs-cuvette.jpg"
+  alt:
+    tr: "Optik tutucuda femtosaniye lazerle ışınlanan mikroküre süspansiyonu içeren küvet"
+    en: "A cuvette of microsphere suspension under femtosecond laser irradiation, held in an optical mount"
+
+- image: "assets/img/vials-setup.jpg"
+  alt:
+    tr: "Laboratuvar masasında optik tutucuların önünde berrak, pembe ve süt beyazı süspansiyon içeren üç numune şişesi"
+    en: "Three sample vials with clear, pink and milky suspensions in front of optical mounts on a lab table"
+
+- image: "assets/img/microscope-8um.jpg"
+  alt:
+    tr: "8 mikrometrelik mikrokürelerin 40x mikroskop görüntüsü, 50 mikrometrelik ölçek çubuğuyla"
+    en: "Microscope image at 40x of 8 micrometer microspheres, with a 50 micrometer scale bar"

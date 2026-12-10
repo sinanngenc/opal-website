@@ -1,0 +1,222 @@
+{%- import "icons.njk" as icons -%}
+{%- set t = site -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.name }} | {{ site.full_name }}</title>
+<meta name="description" content="{{ site.meta_description | t(lang) }}">
+<link rel="alternate" hreflang="tr" href="{{ root }}index.html">
+<link rel="alternate" hreflang="en" href="{{ root }}en/index.html">
+<link rel="icon" type="image/png" href="{{ root }}assets/favicon.png">
+<link rel="apple-touch-icon" href="{{ root }}assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="nav-logo" href="#top"><img src="{{ root }}assets/img/opal-logo-white.png" alt="{{ site.name }}, {{ site.full_name }}"></a>
+    <div class="nav-links">
+      <a href="#research">{{ t.nav.research | t(lang) }}</a>
+      <a href="#team">{{ t.nav.team | t(lang) }}</a>
+      <a href="#publications">{{ t.nav.publications | t(lang) }}</a>
+      <a href="#join">{{ t.nav.join | t(lang) }}</a>
+      <a href="#contact">{{ t.nav.contact | t(lang) }}</a>
+      <div class="lang-switch">
+        <a href="{{ root }}index.html" lang="tr" hreflang="tr"{% if lang == "tr" %} aria-current="page"{% endif %}>{{ icons.flagTR() }}TR</a>
+        <a href="{{ root }}en/index.html" lang="en" hreflang="en"{% if lang == "en" %} aria-current="page"{% endif %}>{{ icons.flagUK() }}EN</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section id="top" class="bg-white">
+  <div class="hero container">
+    <div class="hero-text">
+      <p class="eyebrow">{{ t.hero.eyebrow | t(lang) }}</p>
+      <h1>{{ t.hero.title | t(lang) }}</h1>
+      <p class="hero-lede">{{ t.hero.lede | t(lang) }}</p>
+      <div class="hero-buttons">
+        <a class="button button-primary" href="#research">{{ t.hero.primary_button | t(lang) }}</a>
+        <a class="button button-outline" href="#join">{{ t.hero.secondary_button | t(lang) }}</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="carousel" data-carousel>
+        {%- for s in carousel %}
+        <div class="slide{% if loop.first %} is-active{% endif %}" data-slide>
+          <img src="{{ root }}{{ s.image }}" alt="{{ s.alt | t(lang) }}"{% if not loop.first %} loading="lazy"{% endif %}>
+        </div>
+        {%- endfor %}
+        <div class="carousel-dots">
+          {%- for s in carousel %}
+          <button type="button" data-dot="{{ loop.index0 }}" aria-label="{% if lang == 'tr' %}{{ loop.index }}{{ t.hero.slide_label.tr }}{% else %}{{ t.hero.slide_label.en }}{{ loop.index }}{% endif %}"{% if loop.first %} aria-current="true"{% endif %}><span></span></button>
+          {%- endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="research" class="section container">
+  <div class="section-head research-intro">
+    <p class="eyebrow">{{ t.research.eyebrow | t(lang) }}</p>
+    <h2 class="section-title">{{ t.research.title | t(lang) }}</h2>
+    <p>{{ t.research.intro | t(lang) }}</p>
+  </div>
+  <div class="card-grid">
+    {%- for r in research %}
+    <div class="card">
+      {{ icons.research(r.icon) }}
+      <h3>{{ r.title | t(lang) }}</h3>
+      <p>{{ r.text | t(lang) }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="team" class="team bg-white">
+  <div class="team-inner section container">
+    <div class="section-head">
+      <p class="eyebrow">{{ t.team.eyebrow | t(lang) }}</p>
+      <h2 class="section-title">{{ t.team.title | t(lang) }}</h2>
+    </div>
+
+    <div class="pi">
+      <img class="pi-photo" src="{{ root }}{{ people.pi.photo }}" alt="{{ people.pi.name }}">
+      <div class="pi-text">
+        <p class="pi-label">{{ t.team.pi_label | t(lang) }}</p>
+        <h3 class="pi-name">{{ people.pi.name }}</h3>
+        <p class="pi-line">{{ people.pi.affiliation | t(lang) }}</p>
+        <p class="pi-line">{{ people.pi.role | t(lang) }}</p>
+        <p class="pi-bio">{{ people.pi.bio | t(lang) }}</p>
+      </div>
+    </div>
+
+    <div class="group">
+      <div class="group-head">
+        <h4>{{ t.team.students | t(lang) }}</h4>
+        <div class="legend">
+          {%- for code, label in t.project_types %}
+          <span><span class="badge">{{ code }}</span> {{ label | t(lang) }}</span>
+          {%- endfor %}
+        </div>
+      </div>
+      <div class="people-grid">
+        {%- for p in people.students | bySurname %}
+        <div class="person">
+          <div class="avatar" aria-hidden="true">{{ p.name | initials }}</div>
+          <div>
+            <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
+            <p class="person-topic">{{ p.topic | t(lang) }}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+
+    {%- if people.alumni and people.alumni.length %}
+    <div class="group">
+      <h4 class="group-head">{{ t.team.alumni | t(lang) }}</h4>
+      <div class="people-grid">
+        {%- for p in people.alumni | bySurname %}
+        <div class="person is-alumni">
+          <div class="avatar" aria-hidden="true">{{ p.name | initials }}</div>
+          <div>
+            <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
+            <p class="person-topic">{{ p.topic | t(lang) }}</p>
+          </div>
+        </div>
+        {%- endfor %}
+      </div>
+    </div>
+    {%- endif %}
+
+    <div class="collaborators">
+      <h4>{{ t.team.collaborators | t(lang) }}</h4>
+      {%- for c in people.collaborators %}
+      <p>{{ c | t(lang) }}</p>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="pubs section container">
+  <div class="section-head">
+    <p class="eyebrow">{{ t.publications.eyebrow | t(lang) }}</p>
+    <h2 class="section-title">{{ t.publications.title | t(lang) }}</h2>
+  </div>
+  <div class="pub-list">
+    {%- for pub in publications | byYearDesc %}
+    <article class="pub">
+      <span class="pub-year">{{ pub.year }}</span>
+      <div class="pub-body">
+        <p class="pub-title">{{ pub.title }}</p>
+        <p class="pub-meta">{{ pub.authors }}. {{ pub.venue }}.{% if pub.doi %} <a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}</p>
+      </div>
+    </article>
+    {%- endfor %}
+  </div>
+</section>
+
+<section id="join" class="bg-dark">
+  <div class="join container">
+    <div class="join-text">
+      <h2 class="section-title">{{ t.join.title | t(lang) }}</h2>
+      <p>{{ t.join.text | t(lang) }}</p>
+      <a class="button button-light" href="{{ site.contact.email | mailto(t.join.email_subject | t(lang)) }}">{{ t.join.button | t(lang) }}</a>
+    </div>
+    <div class="join-art">
+      {% include "join-art.svg" %}
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer id="contact" class="bg-white">
+  <div class="footer-grid container">
+    <div class="footer-col">
+      <h3>{{ t.footer.contact | t(lang) }}</h3>
+      <p><a href="mailto:{{ site.contact.email }}">{{ site.contact.email }}</a>{% if site.contact.email_alt %} / <a href="mailto:{{ site.contact.email_alt }}">{{ site.contact.email_alt }}</a>{% endif %}</p>
+      <p>{{ t.footer.office | t(lang) }} {{ site.contact.office }} · {{ t.footer.lab | t(lang) }} {{ site.contact.lab }}</p>
+    </div>
+    <div class="footer-col">
+      <h3>{{ t.footer.address_title | t(lang) }}</h3>
+      <p>{{ t.footer.address | t(lang) | safe }}</p>
+    </div>
+    <div class="footer-col">
+      <h3>{{ t.footer.elsewhere | t(lang) }}</h3>
+      <p><a href="{{ site.links.orcid }}">ORCID</a> · <a href="{{ site.links.scholar }}">Google Scholar</a> · <a href="{{ site.links.linkedin }}">LinkedIn</a></p>
+    </div>
+  </div>
+  <div class="footer-bottom container">© {{ site.year }} {{ site.name }}, {{ site.full_name }} · {{ t.footer.university | t(lang) }}</div>
+</footer>
+
+<script>
+(function () {
+  var root = document.querySelector('[data-carousel]');
+  if (!root) return;
+  var slides = root.querySelectorAll('[data-slide]');
+  var dots = root.querySelectorAll('[data-dot]');
+  var i = 0, timer = null;
+  function show(n) {
+    i = n;
+    slides.forEach(function (el, k) { el.classList.toggle('is-active', k === n); });
+    dots.forEach(function (d, k) { d.setAttribute('aria-current', k === n ? 'true' : 'false'); });
+  }
+  function start() { clearInterval(timer); timer = setInterval(function () { show((i + 1) % slides.length); }, 5000); }
+  dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-dot')); start(); }); });
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!reduce && slides.length > 1) start();
+})();
+</script>
+</body>
+</html>

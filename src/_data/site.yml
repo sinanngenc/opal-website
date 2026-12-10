@@ -1,0 +1,85 @@
+# Genel site bilgileri ve arayüz metinleri.
+# Her metnin "tr" ve "en" karşılığı var. Birini değiştirirken diğerini de güncelleyin.
+
+name: "OPAL"
+full_name: "Optical Particle Analysis Lab"
+year: 2026
+
+contact:
+  email: "sinan.genc@agu.edu.tr"
+  email_alt: "s.genc@ieee.org"
+  office: "F1D05"
+  lab: "LB013"
+
+links:
+  orcid: "https://orcid.org/0000-0002-6909-723X"
+  scholar: "https://scholar.google.com/citations?user=r_5RhycAAAAJ"
+  linkedin: "https://www.linkedin.com/in/sinangenc"
+
+meta_description:
+  tr: "OPAL, Abdullah Gül Üniversitesi bünyesinde ışık saçılması ve makine öğrenmesiyle mikroparçacık ve mikroplastik karakterizasyonu üzerine çalışan bir araştırma grubudur."
+  en: "OPAL is a research group at Abdullah Gül University working on light scattering and machine learning for microparticle and microplastic characterization."
+
+nav:
+  research: { tr: "Araştırma", en: "Research" }
+  team: { tr: "Ekip", en: "Team" }
+  publications: { tr: "Yayınlar", en: "Publications" }
+  join: { tr: "Katılın", en: "Join us" }
+  contact: { tr: "İletişim", en: "Contact" }
+
+hero:
+  eyebrow:
+    tr: "Abdullah Gül Üniversitesi · Elektrik-Elektronik Mühendisliği"
+    en: "Abdullah Gül University · Electrical and Electronics Engineering"
+  title:
+    tr: "Parçacıkları saçtıkları ışıktan okuyoruz."
+    en: "Reading particles from the light they scatter."
+  lede:
+    tr: "OPAL, mikroparçacıkların boyutunu, malzemesini ve konsantrasyonunu belirleyen düşük maliyetli optik sistemler ve makine öğrenmesi yöntemleri geliştirir. Odak noktamız su ve havadaki mikroplastikler."
+    en: "OPAL develops low-cost optical systems and machine learning methods that estimate the size, material and concentration of microparticles, with a focus on microplastics in water and air."
+  primary_button: { tr: "Araştırmalarımızı keşfedin", en: "Explore our research" }
+  secondary_button: { tr: "Laboratuvara katılın", en: "Join the lab" }
+  slide_label: { tr: ". slaytı göster", en: "Show slide " }
+
+research:
+  eyebrow: { tr: "Araştırma", en: "Research" }
+  title: { tr: "Neler üzerinde çalışıyoruz", en: "What we work on" }
+  intro:
+    tr: "Çalışmalarımız optik, elektronik ve verinin kesişiminde yer alıyor: parçacıkların ışığı nasıl saçtığını modelliyor, bunu ölçen basit cihazlar kuruyor ve ters problemi çözen algoritmalar eğitiyoruz."
+    en: "Our work sits between optics, electronics and data: we model how particles scatter light, build simple instruments to measure it, and train algorithms to solve the inverse problem."
+
+team:
+  eyebrow: { tr: "Ekip", en: "Team" }
+  title: { tr: "Ekibimiz", en: "People" }
+  pi_label: { tr: "Grup lideri", en: "Principal investigator" }
+  students: { tr: "Lisans araştırmacıları", en: "Undergraduate researchers" }
+  alumni: { tr: "Mezunlar", en: "Alumni" }
+  collaborators: { tr: "İş birlikçiler", en: "Collaborators" }
+
+# Öğrenci kartlarındaki etiketler (people.yml içinde "type" alanı)
+project_types:
+  URP: { tr: "Lisans Araştırma Projesi", en: "Undergraduate Research Project" }
+  SDP: { tr: "Bitirme Projesi", en: "Senior Design Project" }
+
+publications:
+  eyebrow: { tr: "Yayınlar", en: "Publications" }
+  title: { tr: "Seçilmiş makaleler", en: "Selected papers" }
+
+join:
+  title: { tr: "OPAL'a katılın", en: "Join OPAL" }
+  text:
+    tr: "Optik, sensörler, benzetim ya da makine öğrenmesine meraklı tüm AGÜ lisans öğrencilerine kapımız açık. Üyelerimiz düzenek kurmaktan makale yazmaya kadar gerçek araştırma projelerinde çalışıyor. Önceden laboratuvar deneyimi gerekmiyor."
+    en: "We welcome AGÜ undergraduates curious about optics, sensors, simulation or machine learning. Members work on real research projects, from building setups to writing papers. No prior lab experience is required."
+  button: { tr: "Bize ulaşın", en: "Get in touch" }
+  email_subject: { tr: "OPAL'a katılmak istiyorum", en: "Joining OPAL" }
+
+footer:
+  contact: { tr: "İletişim", en: "Contact" }
+  office: { tr: "Ofis", en: "Office" }
+  lab: { tr: "Laboratuvar", en: "Lab" }
+  address_title: { tr: "Adres", en: "Address" }
+  address:
+    tr: "Elektrik-Elektronik Mühendisliği Bölümü<br>Abdullah Gül Üniversitesi, Kayseri, Türkiye"
+    en: "Department of Electrical and Electronics Engineering<br>Abdullah Gül University, Kayseri, Türkiye"
+  elsewhere: { tr: "Diğer profiller", en: "Elsewhere" }
+  university: { tr: "Abdullah Gül Üniversitesi", en: "Abdullah Gül University" }

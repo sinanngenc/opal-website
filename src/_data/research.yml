@@ -1,0 +1,26 @@
+# Araştırma kartları. "icon" alanı için kullanılabilen değerler:
+# scattering, ml, sensor, simulation
+
+- icon: scattering
+  title: { tr: "Açısal ışık saçılması", en: "Angular light scattering" }
+  text:
+    tr: "Mikroplastik küreleri ve iki malzemeli karışımları karakterize etmek için Mie teorisi ve dalga boyuna bağlı açısal saçılma desenlerinin ölçümü."
+    en: "Mie theory and measurement of wavelength-dependent angular scattering patterns to characterize microplastic spheres and binary mixtures of materials."
+
+- icon: ml
+  title: { tr: "Ters problemler için makine öğrenmesi", en: "Machine learning for inverse problems" }
+  text:
+    tr: "Ölçülen saçılma sinyallerinden parçacık boyutunu, kırılma indisini ve konsantrasyonu çıkaran rastgele orman ve regresyon modelleri."
+    en: "Random forest and regression models that recover particle size, refractive index and concentration from measured scattering signals."
+
+- icon: sensor
+  title: { tr: "Düşük maliyetli optik sensörler", en: "Low-cost optical sensors" }
+  text:
+    tr: "Çok açılı PM2.5 ve PM10 toz ölçümünden sulama suyu kalitesine kadar uygun maliyetli lazer düzenekleri ve uyarlanmış ticari sensörler."
+    en: "Affordable laser setups and modified commercial sensors, from multi-angle dust sensing for PM2.5 and PM10 to irrigation water quality."
+
+- icon: simulation
+  title: { tr: "Elektromanyetik benzetim", en: "Electromagnetic simulation" }
+  text:
+    tr: "Tek parçacık modellerinin ve eğitilmiş algoritmaların nerede yetersiz kaldığını sınamak için küresel olmayan parçacıkların ve yoğun süspansiyonların FDTD benzetimleri."
+    en: "FDTD simulations of non-spherical particles and dense suspensions, to test where single-particle models and trained algorithms break down."
