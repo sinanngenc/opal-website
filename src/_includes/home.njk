@@ -116,6 +116,7 @@
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
+{% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
           </div>
         </div>
         {%- endfor %}
@@ -132,6 +133,7 @@
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
+{% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
           </div>
         </div>
         {%- endfor %}
