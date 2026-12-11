@@ -156,9 +156,10 @@
     <h2 class="section-title">{{ t.publications.title | t(lang) }}</h2>
   </div>
   <div class="pub-list">
-    {%- for pub in publications | byYearDesc %}
+        {%- set pubs = publications | byYearDesc %}
+    {%- for pub in pubs %}
     <article class="pub">
-      <span class="pub-year">{{ pub.year }}</span>
+      <span class="pub-year">{% if loop.first or pubs[loop.index0 - 1].year != pub.year %}{{ pub.year }}{% endif %}</span>
       <div class="pub-body">
         <p class="pub-title">{{ pub.title }}</p>
         <p class="pub-meta">{{ pub.authors }}. {{ pub.venue }}.{% if pub.doi %} <a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}</p>
