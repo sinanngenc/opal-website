@@ -12,6 +12,12 @@
   authors: "S. Genc"
   venue: "Gazi University Journal of Science Part A: Engineering and Innovation"
   doi: "Accepted."
+
+- year: 2026
+  title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
+  authors: "S. Genc"
+  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press"
+  doi: "10.1201/9781003649519"
   
 - year: 2026
   title: "Disorder-engineered hybrid plasmonic cavities for emission control of defects in hBN"
@@ -19,18 +25,18 @@
   venue: "ACS Photonics 13(4), 937–948"
   doi: "10.1021/acsphotonics.5c02063"
 
-- year: 2026
-  title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
+- year: 2024
+  title: "The effect of medium refractive index on microparticle characterization by optical scattering"
   authors: "S. Genc"
-  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press"
-  doi: "10.1201/9781003649519"
+  venue: "Photonics Letters of Poland 16(2), 19–21"
+  doi: "10.4302/plp.v16i2.1239"
 
 - year: 2024
   title: "Size, material type, and concentration estimation for micro-particles in liquid samples"
   authors: "S. Genc, T. Erdem, K. İçöz"
   venue: "Sensors and Actuators A: Physical 370, 115265"
   doi: "10.1016/j.sna.2024.115265"
-
+  
 - year: 2023
   title: "Numerical analysis and experimental verification of optical scattering from microplastics"
   authors: "S. Genc, K. İçöz, T. Erdem"
