@@ -69,8 +69,8 @@ publications:
 join:
   title: { tr: "OPAL'a katılın", en: "Join OPAL" }
   text:
-    tr: "Optik, sensörler, benzetim ya da makine öğrenmesine meraklı tüm AGÜ lisans öğrencilerine kapımız açık. Üyelerimiz düzenek kurmaktan makale yazmaya kadar gerçek araştırma projelerinde çalışıyor. Önceden laboratuvar deneyimi gerekmiyor."
-    en: "We welcome AGÜ undergraduates curious about optics, sensors, simulation or machine learning. Members work on real research projects, from building setups to writing papers. No prior lab experience is required."
+    tr: "Optik, sensörler, benzetim ya da makine öğrenmesine meraklı tüm AGÜ öğrencilerine kapımız açık. Üyelerimiz düzenek kurmaktan makale yazmaya kadar gerçek araştırma projelerinde çalışıyor. Önceden laboratuvar deneyimi gerekmiyor."
+    en: "We welcome AGÜ students curious about optics, sensors, simulation or machine learning. Members work on real research projects, from building setups to writing papers. No prior lab experience is required."
   button: { tr: "Bize ulaşın", en: "Get in touch" }
   email_subject: { tr: "OPAL'a katılmak istiyorum", en: "Joining OPAL" }
 
