@@ -18,36 +18,45 @@ pi:
 
 students:
   - name: "Nazlıcan Çelik"
+    photo: "nazlican-celik.jpg"
     type: URP
     topic: { tr: "Lumerical benzetimleri, görüntü işleme, ışık tabanlı sensörler", en: "Lumerical simulations, image processing, light-based sensors" }
   - name: "Ceren Nur Karabulutlu"
+    photo: "ceren-nur-karabulutlu.jpg"
     type: URP
     topic: { tr: "Ticari meyve sularında iki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures in commercial juice" }
   - name: "Hatice Keskinoğlu"
+    photo: "hatice-keskinoglu.jpg"
     type: URP
     topic: { tr: "Ultra yüksek kaliteli ekran uygulamaları için sinyal işleme", en: "Signal processing for ultra-high-quality display applications" }
   - name: "Zeynep Su Semiz"
+    photo: "zeynep-su-semiz.jpg"
     type: URP
     topic: { tr: "Suda iki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures in water" }
   - name: "Arda Şimşek"
     type: SDP
     topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
   - name: "Beyza Yıldırım"
+    photo: "beyza-yildirim.jpg"
     type: SDP
     topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
   - name: "Esra Yıldırım"
+    photo: "esra-yildirim.jpg"
     type: SDP
     topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
   - name: "Ömer Said Yılmaz"
+    photo: "omer-said-yilmaz.jpg"
     type: URP
     topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi", en: "Optical irrigation water quality sensing" }
     note: "TÜBİTAK 2209-A"
- 
+
 alumni:
   - name: "Batuhan Can"
+    photo: "batuhan-can.jpg"
     type: SDP
     topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
   - name: "Halit Gök"
+    photo: "halit-gok.jpg"
     type: URP
     topic: { tr: "2B mikroskop görüntülerinden 3B görüntü oluşturma", en: "3D image reconstruction from 2D microscope images" }
   - name: "Sude Nur Görez"
@@ -57,15 +66,16 @@ alumni:
     type: SDP
     topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
   - name: "Esma Nur Karadağ"
+    photo: "esma-nur-karadag.jpg"
     type: SDP
     topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
 
 collaborators:
   - tr: "Prof. Dr. Alpan Bek, Çevre Fotoniği Araştırma Grubu, Fizik Bölümü, ODTÜ"
     en: "Prof. Alpan Bek, Environmental Photonics group, Department of Physics, METU"
-  - tr: "Doç. Dr. Hümeyra Çağlayan, Fotonik Entegrasyon Grubu, Eindhoven Teknoloji Üniversitesi, Hollanda"
-    en: "Assoc. Prof. Humeyra Caglayan, Photonic Integration group, Eindhoven University of Technology, the Netherlands"
   - tr: "Doç. Dr. Talat Özden, Güneş Enerjisi Uygulama ve Araştırma Merkezi (GÜNAM), ODTÜ"
     en: "Assoc. Prof. Talat Özden, Center for Solar Energy Research and Applications (GÜNAM), METU"
+  - tr: "Doç. Dr. Hümeyra Çağlayan, Fotonik Entegrasyon Grubu, Eindhoven Teknoloji Üniversitesi, Hollanda"
+    en: "Assoc. Prof. Humeyra Caglayan, Photonic Integration group, Eindhoven University of Technology, the Netherlands"
   - tr: "Prof. Dr. T. D. Subash, Zhejiang Okyanus Üniversitesi, Çin"
     en: "Prof. T. D. Subash, Zhejiang Ocean University, China"
