@@ -64,7 +64,7 @@ project_types:
 
 publications:
   eyebrow: { tr: "Yayınlar", en: "Publications" }
-  title: { tr: "Seçilmiş makaleler", en: "Selected papers" }
+  title: { tr: "Seçilmiş yayınlar", en: "Selected publications" }
 
 join:
   title: { tr: "OPAL'a katılın", en: "Join OPAL" }
