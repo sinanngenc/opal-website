@@ -13,12 +13,12 @@
   --student-tint: #E3EAFF;
   --alumni: #4A5568;
   --alumni-tint: #EEF0F4;
-  --display: "Space Grotesk", system-ui, sans-serif;
+   --display: "Source Serif 4", Georgia, serif;
 }
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--ground); color: var(--ink); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.55; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: "Source Sans 3", system-ui, sans-serif; font-size: 16px; line-height: 1.55; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { color: var(--accent-dark); text-decoration: underline; }
 img { max-width: 100%; }
@@ -56,7 +56,7 @@ h1, h2, h3, h4, p { margin: 0; }
 /* Hero */
 .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 88px; padding-bottom: 96px; }
 .hero-text { flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
-.hero h1 { font-family: var(--display); font-size: 56px; line-height: 1.05; font-weight: 700; letter-spacing: -0.02em; }
+.hero h1 { font-family: var(--display); font-size: 56px; line-height: 1.05; font-weight: 700; letter-spacing: -0.01em; }
 .hero-lede { font-size: 19px; color: var(--text); max-width: 560px; }
 .hero-buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px; }
 .hero-media { flex: 1 1 380px; min-width: 0; }
