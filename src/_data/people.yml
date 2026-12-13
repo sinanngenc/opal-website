@@ -34,6 +34,7 @@ students:
     type: URP
     topic: { tr: "Suda iki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures in water" }
   - name: "Arda Şimşek"
+    photo: "arda-simsek.jpg"
     type: SDP
     topic: { tr: "Hava kalitesi izleme sensörleri", en: "Air quality monitoring sensors" }
   - name: "Beyza Yıldırım"
