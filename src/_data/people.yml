@@ -61,9 +61,11 @@ alumni:
     type: URP
     topic: { tr: "2B mikroskop görüntülerinden 3B görüntü oluşturma", en: "3D image reconstruction from 2D microscope images" }
   - name: "Sude Nur Görez"
+    photo: "sude-nur-gorez.jpg"
     type: URP
     topic: { tr: "Görüntü işleme, örüntü tanıma", en: "Image processing, pattern recognition" }
   - name: "İbrahim Hançer"
+    photo: "ibrahim-hancer.jpg"
     type: SDP
     topic: { tr: "İki bileşenli mikroplastik karışımları", en: "Binary microplastic mixtures" }
   - name: "Esma Nur Karadağ"
