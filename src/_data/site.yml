@@ -54,7 +54,7 @@ team:
   title: { tr: "Ekibimiz", en: "People" }
   pi_label: { tr: "Grup lideri", en: "Principal investigator" }
   students: { tr: "Lisans araştırmacıları", en: "Undergraduate researchers" }
-  alumni: { tr: "Mezunlar", en: "Alumni" }
+  alumni: { tr: "Eski üyeler", en: "Former members" }
   collaborators: { tr: "İş birlikçiler", en: "Collaborators" }
 
 # Öğrenci kartlarındaki etiketler (people.yml içinde "type" alanı)
