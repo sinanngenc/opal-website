@@ -13,7 +13,8 @@
 <link rel="apple-touch-icon" href="{{ root }}assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="{{ root }}assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
 </head>
 <body>
 
@@ -111,11 +112,11 @@
       <div class="people-grid">
         {%- for p in people.students | bySurname %}
         <div class="person">
-          <img class="avatar" src="{{ root }}assets/img/member-active.png" alt="" width="48" height="48">
+          {% if p.photo %}<img class="avatar is-photo" src="{{ root }}assets/img/people/{{ p.photo }}" alt="{{ p.name }}" width="48" height="48" loading="lazy">{% else %}<img class="avatar" src="{{ root }}assets/img/member-active.png" alt="" width="48" height="48">{% endif %}
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
-{% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
+            {% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
           </div>
         </div>
         {%- endfor %}
@@ -128,11 +129,11 @@
       <div class="people-grid">
         {%- for p in people.alumni | bySurname %}
         <div class="person is-alumni">
-          <img class="avatar" src="{{ root }}assets/img/member-alumni.png" alt="" width="48" height="48">
+          {% if p.photo %}<img class="avatar is-photo" src="{{ root }}assets/img/people/{{ p.photo }}" alt="{{ p.name }}" width="48" height="48" loading="lazy">{% else %}<img class="avatar" src="{{ root }}assets/img/member-alumni.png" alt="" width="48" height="48">{% endif %}
           <div>
             <p class="person-name">{{ p.name }}{% if p.type %} <span class="badge" title="{{ t.project_types[p.type] | t(lang) }}">{{ p.type }}</span>{% endif %}</p>
             <p class="person-topic">{{ p.topic | t(lang) }}</p>
-{% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
+            {% if p.note %}<p class="person-topic">{{ p.note | t(lang) }}</p>{% endif %}
           </div>
         </div>
         {%- endfor %}
@@ -140,12 +141,6 @@
     </div>
     {%- endif %}
 
-    <div class="collaborators">
-      <h4>{{ t.team.collaborators | t(lang) }}</h4>
-      {%- for c in people.collaborators %}
-      <p>{{ c | t(lang) }}</p>
-      {%- endfor %}
-    </div>
   </div>
 </section>
 
@@ -155,7 +150,7 @@
     <h2 class="section-title">{{ t.publications.title | t(lang) }}</h2>
   </div>
   <div class="pub-list">
-           {%- for pub in publications | byYearDesc %}
+    {%- for pub in publications | byYearDesc %}
     <article class="pub">
       <span class="pub-year">{{ pub.year }}</span>
       <div class="pub-body">
