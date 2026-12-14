@@ -8,10 +8,14 @@
   doi: "10.1016/j.optlastec.2026.117258"
 
 - year: 2026
+  title: "Analytical Figures of Merit of Lithography-Free Copper-Assisted Chemically Etched Silicon SERS Substrates"
+  authors: "S. Genc, Z. Canturk, B. Altinsoy, D. Tuzel, H. Nasser, R. Turan, and A. Bek*"
+  venue: "Microchemical (Accepted)"
+  
+- year: 2026
   title: "Generalization of multi-output regressors for inverse particle characterization from optical scattering descriptors"
   authors: "S. Genc*"
   venue: "Gazi University Journal of Science Part A: Engineering and Innovation (Accepted)"
-  
 
 - year: 2026
   title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
