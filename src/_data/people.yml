@@ -48,8 +48,8 @@ students:
   - name: "Ömer Said Yılmaz"
     photo: "omer-said-yilmaz.jpg"
     type: URP
-    topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi", en: "Optical irrigation water quality sensing" }
-    note: "TÜBİTAK 2209-A (Applied.)"
+    topic: { tr: "Sulama suyu kalitesinin optik yöntemlerle ölçülmesi (Başvuru)", en: "Optical irrigation water quality sensing (Application)" }
+    note: "TÜBİTAK 2209-A"
 
 alumni:
   - name: "Batuhan Can"
