@@ -8,6 +8,13 @@ export default function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/CNAME": "CNAME" });
 
+  // Sitenin tam adresi. Alan adı değişirse (ör. opal.agu.edu.tr) sadece bu satırı değiştirin.
+  eleventyConfig.addGlobalData("siteUrl", "https://opalphotonics.org");
+
+  // Her derlemede değişen bilgiler: footer yılı ve CSS önbellek numarası
+  const now = new Date();
+  eleventyConfig.addGlobalData("build", { year: now.getFullYear(), v: now.getTime() });
+
   // Pick the right language from a { tr: "...", en: "..." } object (or return plain strings unchanged)
   eleventyConfig.addFilter("t", (value, lang) => {
     if (value && typeof value === "object" && !Array.isArray(value)) return value[lang] ?? value.en ?? "";
