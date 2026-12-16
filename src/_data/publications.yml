@@ -2,16 +2,16 @@
 # Başlık, yazarlar ve dergi bilgisi iki dilde de aynı gösterilir.
 
 - year: 2027
+  title: "Analytical Figures of Merit of Lithography-Free Copper-Assisted Chemically Etched Silicon SERS Substrates"
+  authors: "S. Genc, Z. Canturk, B. Altinsoy, D. Tuzel, H. Nasser, R. Turan, and A. Bek*"
+  venue: "Microchemical 232, 120678"
+  doi: "10.1016/j.microc.2026.120678"
+  
+- year: 2027
   title: "Increased particle retention against sedimentation in polystyrene microsphere suspensions under femtosecond laser irradiation"
   authors: "H. Moazzamia, I. H. Tan, A. Bek, S. Genc*"
   venue: "Optics & Laser Technology 207, 117258"
   doi: "10.1016/j.optlastec.2026.117258"
-
-- year: 2026
-  title: "Analytical Figures of Merit of Lithography-Free Copper-Assisted Chemically Etched Silicon SERS Substrates"
-  authors: "S. Genc, Z. Canturk, B. Altinsoy, D. Tuzel, H. Nasser, R. Turan, and A. Bek*"
-  venue: "Microchemical , 120678"
-  doi: "10.1016/j.microc.2026.120678"
   
 - year: 2026
   title: "Generalization of multi-output regressors for inverse particle characterization from optical scattering descriptors"
