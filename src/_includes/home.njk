@@ -53,7 +53,7 @@
 <section id="top" class="bg-white">
   <div class="hero container">
     <div class="hero-text">
-      <p class="eyebrow">{{ t.hero.eyebrow | t(lang) }}</p>
+      <p class="eyebrow hero-eyebrow">{% for part in (t.hero.eyebrow | t(lang)).split(" · ") %}<span class="nw">{{ part }}</span>{% if not loop.last %}<span class="sep"> · </span>{% endif %}{% endfor %}</p>
       <h1>{{ t.hero.title | t(lang) }}</h1>
       <p class="hero-lede">{{ t.hero.lede | t(lang) }}</p>
       <div class="hero-buttons">
