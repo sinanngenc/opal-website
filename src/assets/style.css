@@ -131,7 +131,11 @@ h1, h2, h3, h4, p { margin: 0; }
 .footer-col p { font-size: 15px; color: var(--text); }
 .footer-bottom { padding-top: 20px; padding-bottom: 32px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); }
 
+.hero-eyebrow .nw { white-space: nowrap; }
 @media (max-width: 640px) {
+  .hero-eyebrow { font-size: 12px; letter-spacing: 0.05em; }
+  .hero-eyebrow .sep { display: none; }
+  .hero-eyebrow .nw { display: block; }
   .container { padding-left: 20px; padding-right: 20px; }
   .hero h1 { font-size: 40px; }
   .section-title { font-size: 32px; }
