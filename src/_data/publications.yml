@@ -1,4 +1,4 @@
-# Seçilmiş yayınlar. Her grubun içinde yıla göre otomatik sıralanır (en yeni en üstte).
+# Yayınlar. Her grubun içinde yıla göre otomatik sıralanır (en yeni en üstte).
 # type: article (dergi makalesi), chapter (kitap bölümü) veya conference (konferans bildirisi)
 # Gruplar sitede şu sırayla görünür: dergi makaleleri, kitap bölümleri, konferans bildirileri.
 # Bir grupta hiç yayın yoksa o başlık sitede görünmez.
@@ -22,9 +22,42 @@
 
 - type: article
   year: 2026
+  title: "Angular scattering–based fraction estimation of microplastic mixtures using a hybrid physical and machine-learning approach"
+  authors: "Z. S. Semiz, C. N. Karabulutlu, I. Hancer, E. Karadag, B. Can, S. Genc*"
+  venue: "In preparation"
+
+- type: article
+  year: 2026
+  title: "MPScatLab: an open-source Python engine for the characterization of microplastic particles from multi-wavelength angular light scattering with calibrated uncertainty"
+  authors: "S. Genc*"
+  venue: "Computer Physics Communications (Submitted)"
+
+- type: article
+  year: 2026
+  title: "Detecting and mitigating shape-induced bias in scattering-based microplastic characterization"
+  authors: "S. Genc*"
+  venue: "Journal of Quantitative Spectroscopy and Radiative Transfer (Under review), arXiv preprint"
+  doi: "10.48550/arXiv.2612.12756"
+
+- type: article
+  year: 2026
+  title: "Metal-oxide photonic glasses for colored BIPV: coloration mechanisms and design insights"
+  authors: "P. Sharif*, I. Ozbayrak, E. Cevik, A. H. Aksoy, A. Hekim, S. Genc, S. Coskun, H. E. Unalan, A. Bek*, T. Ozden*"
+  venue: "Renewable Energy (Under review)"
+
+- type: article
+  year: 2026
+  title: "Colored building-integrated photovoltaics with metal-oxide photonic glasses: reachable colors and the limits of angular stability"
+  authors: "S. Genc, T. Ozden, A. Bek*"
+  venue: "Solar Energy (Under review), arXiv preprint"
+  doi: "10.48550/arXiv.2610.18759"
+
+- type: article
+  year: 2026
   title: "Generalization of multi-output regressors for inverse particle characterization from optical scattering descriptors"
   authors: "S. Genc*"
   venue: "Gazi University Journal of Science Part A: Engineering and Innovation (Accepted)"
+  # doi: "10.54287/gujsa.2019200"   # CV'deki DOI; çözümlendiği doğrulanamadı, aktifleştirmeden önce kontrol edin
 
 - type: article
   year: 2026
@@ -54,21 +87,196 @@
   venue: "Royal Society Open Science 10(8), 230586"
   doi: "10.1098/rsos.230586"
 
+- type: article
+  year: 2018
+  title: "FRET enabled light harvesting within quantum dot loaded nanofibers"
+  authors: "Y. Altintas, N. B. Kiremitler, S. Genc, M. S. Onses, E. Mutlugun"
+  venue: "Journal of Physics D: Applied Physics 51(6), 065111"
+  doi: "10.1088/1361-6463/aaa55a"
+
+- type: article
+  year: 2017
+  title: "Rec.2100 color gamut revelation using spectrally ultranarrow emitters"
+  authors: "S. Genc, M. Uguz, O. Yilmaz, E. Mutlugun"
+  venue: "Optical Engineering 56(11), 115106"
+  doi: "10.1117/1.OE.56.11.115106"
+
+- type: article
+  year: 2017
+  title: "Excitonic interaction amongst InP/ZnS salt pellets"
+  authors: "Y. Altintas, A. F. Yazici, M. Unlu, S. Dadi, S. Genc, E. Mutlugun"
+  venue: "Journal of Materials Chemistry C 5(29), 7328–7336"
+  doi: "10.1039/C7TC01827D"
+
+- type: article
+  year: 2016
+  title: "CdSe/ZnS quantum dot films for high performance flexible lighting and display applications"
+  authors: "Y. Altintas, S. Genc, M. Y. Talpur, E. Mutlugun"
+  venue: "Nanotechnology 27(29), 295604"
+  doi: "10.1088/0957-4484/27/29/295604"
+
+- type: article
+  year: 2015
+  title: "Trans–cis isomerization assisted synthesis of solution-processable yellow fluorescent maleic anhydrides for white-light generation"
+  authors: "M. Ozdemir, S. Genc, R. Ozdemir, Y. Altintas, M. Citir, U. Sen, E. Mutlugun, H. Usta"
+  venue: "Synthetic Metals 210, 192–200"
+  doi: "10.1016/j.synthmet.2015.09.027"
+
 # ---------- Kitap bölümleri ----------
 
 - type: chapter
   year: 2026
   title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
   authors: "S. Genc*"
-  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press"
+  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press, 237–251"
   doi: "10.1201/9781003649519-8"
 
 # ---------- Konferans bildirileri ----------
-# Örnek (başındaki # işaretlerini kaldırıp doldurun):
-#
-# - type: conference
-#   year: 2026
-#   title: "Bildiri başlığı"
-#   authors: "S. Genc, ..."
-#   venue: "39th Annual Conference of the IEEE Photonics Society (IPC 2026), Denver, USA"
-#   doi: "10.1109/..."
+
+- type: conference
+  year: 2026
+  title: "Scattering modulation mapping in PARS microscopy for label-free microparticle characterization"
+  authors: "S. Genc, I. Alparslan, N. Uluc"
+  venue: "IEEE Photonics Conference (IPC), Denver, Colorado, USA, Nov. 8–12, 2026, WC1.3"
+
+- type: conference
+  year: 2026
+  title: "Plasmon-coupled hBN defects: scalable emission control by silver dewetting"
+  authors: "S. Genc, O. Yucel, F. Aglarci, C. Rodriguez-Fernandez, A. Yilmaz, H. Caglayan, S. Ates, A. Bek"
+  venue: "Fotonik 2026, Ankara, Turkey, Sept. 11, 2026 (poster)"
+
+- type: conference
+  year: 2026
+  title: "Graphitic polyimide-AuNP substrates for fluorescence-quenched SERS"
+  authors: "N. S. Gen, D. Tuzel, G. A. Khan, S. Genc, S. Kina, A. Bek, K. Cinar"
+  venue: "Fotonik 2026, Ankara, Turkey, Sept. 11, 2026 (poster)"
+
+- type: conference
+  year: 2026
+  title: "Angular scattering-based composition estimation of binary microplastic mixtures"
+  authors: "B. Can, E. N. Karadag, I. Hancer, N. Celik, S. Genc"
+  venue: "Fotonik 2026, Ankara, Turkey, Sept. 11, 2026 (poster)"
+
+- type: conference
+  year: 2026
+  title: "Silver nanowire filter foil SERS sensors"
+  authors: "G. A. Khan, O. Cakir, O. Demirtas, S. Yüksel, V. Masciotti, D. Doganay, S. Coskun, S. Genc, M. Lazzarino, H. E. Unalan, A. Bek"
+  venue: "Fotonik 2026, Ankara, Turkey, Sept. 11, 2026 (poster)"
+
+- type: conference
+  year: 2026
+  title: "Cost-effective SERS platforms based on AuNP-functionalized carbonized polyimide for fluorescence-suppressed Raman detection"
+  authors: "S. Genc, G. A. Khan, D. Tuzel, S. Kina, A. Bek, K. Cinar"
+  venue: "29th International Conference on Raman Spectroscopy (ICORS), Istanbul, Turkey, Aug. 23–28, 2026 (poster)"
+
+- type: conference
+  year: 2026
+  title: "Low-cost, scalable SERS substrates based on copper-assisted chemically etched silicon with inverted surface architectures"
+  authors: "S. Genc, B. Altinsoy, Z. Canturk, H. Nasser, R. Turan, A. Bek"
+  venue: "29th International Conference on Raman Spectroscopy (ICORS), Istanbul, Turkey, Aug. 23–28, 2026"
+
+- type: conference
+  year: 2025
+  title: "Low-cost SERS substrates via AuNP-decorated carbonized polyimide films for fluorescence-quenched Raman sensing"
+  authors: "S. Genc, G. A. Khan, D. Tuzel, S. Kina, A. Bek, K. Cinar"
+  venue: "IEEE Photonics Conference (IPC), Singapore, Nov. 9–13, 2025, WC1.3"
+  doi: "10.1109/IPC65510.2025.11282407"
+
+- type: conference
+  year: 2025
+  title: "Scattering-based optical assessment of microplastics in consumer beverages"
+  authors: "H. Moazzamia, I. H. Tan, S. Abbasi Saedi, A. Bek, S. Genc"
+  venue: "International Conference on Light and Light-Based Technologies (ICLLT), Ankara, Turkey, May 15–17, 2025"
+
+- type: conference
+  year: 2025
+  title: "Disorder-driven hybrid plasmonic nanocavities for broadband enhancement of quantum emission in hBN"
+  authors: "S. Genc"
+  venue: "International Conference on Light and Light-Based Technologies (ICLLT), Ankara, Turkey, May 15–17, 2025 (invited talk)"
+
+- type: conference
+  year: 2024
+  title: "Enhanced photoluminescence from quantum emitter-nanoplasmonic antenna hybridization by a facile fabrication method"
+  authors: "S. Genc, A. Yilmaz, C. Rodriguez-Fernandez, H. Caglayan, A. Bek"
+  venue: "IEEE Photonics Conference (IPC), Rome, Italy, Nov. 10–14, 2024, WF1.3"
+  doi: "10.1109/IPC60965.2024.10799640"
+
+- type: conference
+  year: 2024
+  title: "Inverted pyramids as a low-cost large-scale SERS substrate"
+  authors: "B. Altinsoy, S. Genc, H. Nasser, A. Bek"
+  venue: "Fotonik 2024, Ankara, Turkey, Sept. 2024 (poster)"
+
+- type: conference
+  year: 2024
+  title: "Mie-scattering based detection of microplastics in beverages"
+  authors: "I. H. Tan, S. Genc, A. Bek"
+  venue: "Fotonik 2024, Ankara, Turkey, Sept. 13, 2024 (poster)"
+
+- type: conference
+  year: 2024
+  title: "Facile fabrication of efficient plasmonic nanoantennas for defect center quantum emitters"
+  authors: "S. Genc, A. Yilmaz, C. Rodriguez-Fernandez, H. Caglayan, A. Bek"
+  venue: "Fotonik 2024, Ankara, Turkey, Sept. 13, 2024 (poster)"
+
+- type: conference
+  year: 2024
+  title: "Chemically synthesized inverted pyramids on silicon surfaces for use as substrates in Raman spectroscopy"
+  authors: "S. Genc, B. Altinsoy, H. Nasser, A. Bek"
+  venue: "18th Nanoscience and Nanotechnology Conference (NANOTR), Istanbul, Turkey, Aug. 26–28, 2024 (poster)"
+
+- type: conference
+  year: 2024
+  title: "Categorizing microbeads in water by optical interference and machine learning"
+  authors: "S. Genc, K. Icoz, T. Erdem"
+  venue: "International Conference on Light and Light-Based Technologies (ICLLT), Ankara, Turkey, May 16–18, 2024"
+
+- type: conference
+  year: 2022
+  title: "Machine learning based classification of microparticles using optical scattering simulations"
+  authors: "S. Genc, K. Icoz, T. Erdem"
+  venue: "16th Nanoscience and Nanotechnology Conference (NANOTR), Ankara, Turkey, Sept. 5–8, 2022 (poster)"
+
+- type: conference
+  year: 2021
+  title: "Machine learning assisted particle size and type classification using wavelength-dependent scattering patterns"
+  authors: "S. Genc, K. Icoz, T. Erdem"
+  venue: "International Conference on Optics and Photonics (OPTO), Wroclaw, Poland, Jul. 12–15, 2021, TuS1.4"
+
+- type: conference
+  year: 2018
+  title: "Color simulation and demonstration of perovskite nanocrystal filters for wide color gamut displays"
+  authors: "S. Genc, A. F. Yazici, E. Beskazak, C. Uran, E. Mutlugun"
+  venue: "IEEE Photonics Conference (IPC), Virginia, USA, Sept. 30–Oct. 4, 2018, WP19"
+  doi: "10.1109/IPCon.2018.8527309"
+
+- type: conference
+  year: 2018
+  title: "Redesign of commercial color filters for color enriched LCDs"
+  authors: "S. Genc, C. Uran, E. Mutlugun"
+  venue: "International Conference on Optics and Photonics (OPTO), Gdańsk, Poland, Jul. 4–7, 2018, ThP3.1 (3rd Best Oral Presentation Award)"
+
+- type: conference
+  year: 2017
+  title: "The effect of fourth color component on enhancement of color gamut"
+  authors: "S. Genc, M. Uguz, E. Mutlugun"
+  venue: "IEEE Photonics Conference (IPC), Florida, USA, Oct. 1–5, 2017, TuC1.3, 227–228"
+  doi: "10.1109/IPCon.2017.8116082"
+
+- type: conference
+  year: 2017
+  title: "Quantum dot integrated nanofibers for white LEDs"
+  authors: "E. Mutlugun, Y. Altintas, N. B. Kiremitler, S. Genc, M. S. Onses"
+  venue: "MRS Spring Meeting & Exhibit, Phoenix, USA, Apr. 17–21, 2017, ED6.6.04"
+
+- type: conference
+  year: 2016
+  title: "Polymeric nanocrystal sheets for efficient lighting and display applications"
+  authors: "E. Mutlugun, Y. Altintas, S. Genc, M. Y. Talpur"
+  venue: "MRS Fall Meeting & Exhibit, Boston, USA, Nov. 27–Dec. 2, 2016, BM7.9.12"
+
+- type: conference
+  year: 2016
+  title: "Computational study on NTSC color gamut enhancement using nano emitters"
+  authors: "S. Genc, M. Uguz, E. Mutlugun"
+  venue: "IEEE Photonics Conference (IPC), Hawaii, USA, Oct. 2–6, 2016, WI3.4"
