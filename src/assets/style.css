@@ -84,7 +84,8 @@ h1, h2, h3, h4, p { margin: 0; }
 .team { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .team-inner { display: flex; flex-direction: column; gap: 48px; }
 .pi { display: flex; flex-wrap: wrap; gap: 32px; align-items: center; }
-.pi-photo { width: 160px; height: 160px; flex: none; border-radius: 50%; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #1A2A52; }.pi-text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+.pi-photo { width: 160px; height: 160px; flex: none; border-radius: 50%; object-fit: cover; display: block; box-sizing: border-box; border: 4px solid #1A2A52; }
+.pi-text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
 .pi-label { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .pi-name { font-family: var(--display); font-size: 28px; font-weight: 600; }
 .pi-line { font-size: 16px; color: var(--text); max-width: 680px; }
@@ -110,6 +111,9 @@ h1, h2, h3, h4, p { margin: 0; }
 /* Publications */
 .pubs { display: flex; flex-direction: column; gap: 32px; }
 .pub-list { display: flex; flex-direction: column; gap: 16px; }
+.pub-group { display: flex; flex-direction: column; gap: 16px; }
+.pub-group + .pub-group { margin-top: 24px; }
+.pub-group-title { font-family: var(--display); font-size: 24px; font-weight: 600; }
 .pub { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; }
 .pub-year { font-family: var(--display); font-size: 20px; font-weight: 600; color: var(--muted); flex: none; width: 56px; }
 .pub-body { flex: 1 1 480px; min-width: 0; }
@@ -133,9 +137,10 @@ h1, h2, h3, h4, p { margin: 0; }
 
 .hero-eyebrow .nw { white-space: nowrap; }
 @media (max-width: 640px) {
-  .hero-eyebrow { font-size: 14px; letter-spacing: 0.04em; }
+  .hero-eyebrow { font-size: 12px; letter-spacing: 0.05em; }
   .hero-eyebrow .sep { display: none; }
   .hero-eyebrow .nw { display: block; }
+
   .container { padding-left: 20px; padding-right: 20px; }
   .hero h1 { font-size: 40px; }
   .section-title { font-size: 32px; }
