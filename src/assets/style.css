@@ -110,15 +110,14 @@ h1, h2, h3, h4, p { margin: 0; }
 
 /* Publications */
 .pubs { display: flex; flex-direction: column; gap: 32px; }
-.pub-list { display: flex; flex-direction: column; gap: 16px; }
+.pub-list { display: flex; flex-direction: column; gap: 8px; }
 .pub-group { display: flex; flex-direction: column; gap: 16px; }
 .pub-group + .pub-group { margin-top: 24px; }
 .pub-group-title { font-family: var(--display); font-size: 24px; font-weight: 600; }
-.pub { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: baseline; }
-.pub-year { font-family: var(--display); font-size: 20px; font-weight: 600; color: var(--muted); flex: none; width: 56px; }
+.pub { background: var(--white); border: 1px solid var(--line); border-radius: 12px; padding: 12px 20px; display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: baseline; }.pub-year { font-family: var(--display); font-size: 20px; font-weight: 600; color: var(--muted); flex: none; width: 56px; }
 .pub-body { flex: 1 1 480px; min-width: 0; }
 .pub-title { font-size: 17px; font-weight: 600; }
-.pub-meta { margin-top: 4px; font-size: 15px; color: var(--text); }
+.pub-meta { margin-top: 2px; font-size: 15px; color: var(--text); }
 
 /* Join */
 .join { display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between; padding-top: 88px; padding-bottom: 88px; }
