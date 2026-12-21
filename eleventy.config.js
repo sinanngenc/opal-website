@@ -47,6 +47,11 @@ export default function (eleventyConfig) {
     [...(items || [])].sort((a, b) => (b.year || 0) - (a.year || 0))
   );
 
+  // Keep only publications of one type (article, chapter, conference)
+  eleventyConfig.addFilter("ofType", (items, type) =>
+    (items || []).filter((p) => (p.type || "article") === type)
+  );
+
   // Build an e-mail link with a subject line
   eleventyConfig.addFilter("mailto", (address, subject) =>
     `mailto:${address}${subject ? "?subject=" + encodeURIComponent(subject) : ""}`
