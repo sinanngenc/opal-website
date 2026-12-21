@@ -1,6 +1,28 @@
 # Seçilmiş makaleler. Yıla göre otomatik sıralanır (en yeni en üstte).
 # Başlık, yazarlar ve dergi bilgisi iki dilde de aynı gösterilir.
 
+
+
+- year: 2027
+  title: "MPScatLab: an open-source Python engine for the characterization of microplastic particles from multi-wavelength angular light scattering with calibrated uncertainty"
+  authors: "S. Genc*"
+  venue: "Under review."
+  
+- year: 2027
+  title: "Detecting and Mitigating Shape-Induced Bias in Scattering-Based Microplastic Characterization"
+  authors: "S. Genc*"
+  venue: "Under review."
+  
+- year: 2027
+  title: "Metal-Oxide Photonic Glasses for Colored BIPV: Coloration Mechanisms and Design Insights"
+  authors: "P. Sharif*, I. Ozbayrak, E. Cevik, A.H. Aksoy, A. Hekim, S. Genc, S. Coskun, H. E. Unalan, A. Bek*, and T. Ozden*"
+  venue: "Under review."
+  
+- year: 2027
+  title: "Colored building-integrated photovoltaics with metal-oxide photonic glasses: reachable colors and the limits of angular stability"
+  authors: "S. Genc, T. Ozden, and A. Bek*"
+  venue: "Under review."
+  
 - year: 2027
   title: "Increased particle retention against sedimentation in polystyrene microsphere suspensions under femtosecond laser irradiation"
   authors: "H. Moazzamia, I. H. Tan, A. Bek, S. Genc*"
