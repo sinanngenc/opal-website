@@ -175,44 +175,6 @@
   </div>
 </section>
 
-
-<section id="book" class="pubs section container">
-  <div class="section-head">
-    <p class="eyebrow">{{ t.book.eyebrow | t(lang) }}</p>
-    <h2 class="section-title">{{ t.book.title | t(lang) }}</h2>
-  </div>
-  <div class="pub-list">
-    {%- for pub in book | byYearDesc %}
-    <article class="pub">
-      <span class="pub-year">{{ pub.year }}</span>
-      <div class="pub-body">
-        <p class="pub-title">{{ pub.title }}</p>
-        <p class="pub-meta">{{ pub.authors }}. {{ pub.venue }}.{% if pub.doi %} <a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}</p>
-      </div>
-    </article>
-    {%- endfor %}
-  </div>
-</section>
-
-
-<section id="conference" class="pubs section container">
-  <div class="section-head">
-    <p class="eyebrow">{{ t.conference.eyebrow | t(lang) }}</p>
-    <h2 class="section-title">{{ t.publications.title | t(lang) }}</h2>
-  </div>
-  <div class="pub-list">
-    {%- for pub in conference | byYearDesc %}
-    <article class="pub">
-      <span class="pub-year">{{ pub.year }}</span>
-      <div class="pub-body">
-        <p class="pub-title">{{ pub.title }}</p>
-        <p class="pub-meta">{{ pub.authors }}. {{ pub.venue }}.{% if pub.doi %} <a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a>{% endif %}</p>
-      </div>
-    </article>
-    {%- endfor %}
-  </div>
-</section>
-
 <section id="join" class="bg-dark">
   <div class="join container">
     <div class="join-text">
