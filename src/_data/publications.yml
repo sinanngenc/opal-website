@@ -1,71 +1,74 @@
-# Seçilmiş makaleler. Yıla göre otomatik sıralanır (en yeni en üstte).
-# Başlık, yazarlar ve dergi bilgisi iki dilde de aynı gösterilir.
+# Seçilmiş yayınlar. Her grubun içinde yıla göre otomatik sıralanır (en yeni en üstte).
+# type: article (dergi makalesi), chapter (kitap bölümü) veya conference (konferans bildirisi)
+# Gruplar sitede şu sırayla görünür: dergi makaleleri, kitap bölümleri, konferans bildirileri.
+# Bir grupta hiç yayın yoksa o başlık sitede görünmez.
+# * işareti sorumlu yazarı gösterir. doi satırı isteğe bağlıdır.
 
+# ---------- Dergi makaleleri ----------
 
-
-- year: 2027
-  title: "MPScatLab: an open-source Python engine for the characterization of microplastic particles from multi-wavelength angular light scattering with calibrated uncertainty"
-  authors: "S. Genc*"
-  venue: "Under review"
-  
-- year: 2027
-  title: "Detecting and Mitigating Shape-Induced Bias in Scattering-Based Microplastic Characterization"
-  authors: "S. Genc*"
-  venue: "Under review"
-  
-- year: 2027
-  title: "Metal-Oxide Photonic Glasses for Colored BIPV: Coloration Mechanisms and Design Insights"
-  authors: "P. Sharif*, I. Ozbayrak, E. Cevik, A.H. Aksoy, A. Hekim, S. Genc, S. Coskun, H. E. Unalan, A. Bek*, and T. Ozden*"
-  venue: "Under review"
-  
-- year: 2027
-  title: "Colored building-integrated photovoltaics with metal-oxide photonic glasses: reachable colors and the limits of angular stability"
-  authors: "S. Genc, T. Ozden, and A. Bek*"
-  venue: "Under review"
-  
-- year: 2027
+- type: article
+  year: 2027
   title: "Increased particle retention against sedimentation in polystyrene microsphere suspensions under femtosecond laser irradiation"
   authors: "H. Moazzamia, I. H. Tan, A. Bek, S. Genc*"
   venue: "Optics & Laser Technology 207, 117258"
   doi: "10.1016/j.optlastec.2026.117258"
-  
-- year: 2027
+
+- type: article
+  year: 2027
   title: "Analytical Figures of Merit of Lithography-Free Copper-Assisted Chemically Etched Silicon SERS Substrates"
   authors: "S. Genc, Z. Canturk, B. Altinsoy, D. Tuzel, H. Nasser, R. Turan, and A. Bek*"
-  venue: "Microchemical 232, 120678"
+  venue: "Microchemical Journal 232, 120678"
   doi: "10.1016/j.microc.2026.120678"
-  
-- year: 2026
+
+- type: article
+  year: 2026
   title: "Generalization of multi-output regressors for inverse particle characterization from optical scattering descriptors"
   authors: "S. Genc*"
   venue: "Gazi University Journal of Science Part A: Engineering and Innovation (Accepted)"
 
-- year: 2026
-  title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
-  authors: "S. Genc*"
-  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press"
-  doi: "10.1201/9781003649519-8"
-  
-- year: 2026
+- type: article
+  year: 2026
   title: "Disorder-engineered hybrid plasmonic cavities for emission control of defects in hBN"
   authors: "S. Genc, O. Yücel, F. Ağlarcı, C. Rodriguez-Fernandez, A. Yilmaz, H. Caglayan, S. Ateş, A. Bek*"
   venue: "ACS Photonics 13(4), 937–948"
   doi: "10.1021/acsphotonics.5c02063"
 
-- year: 2024
+- type: article
+  year: 2024
   title: "The effect of medium refractive index on microparticle characterization by optical scattering"
   authors: "S. Genc*"
   venue: "Photonics Letters of Poland 16(2), 19–21"
   doi: "10.4302/plp.v16i2.1239"
 
-- year: 2024
+- type: article
+  year: 2024
   title: "Size, material type, and concentration estimation for micro-particles in liquid samples"
   authors: "S. Genc, T. Erdem, K. İçöz*"
   venue: "Sensors and Actuators A: Physical 370, 115265"
   doi: "10.1016/j.sna.2024.115265"
-  
-- year: 2023
+
+- type: article
+  year: 2023
   title: "Numerical analysis and experimental verification of optical scattering from microplastics"
   authors: "S. Genc, K. İçöz, T. Erdem*"
   venue: "Royal Society Open Science 10(8), 230586"
   doi: "10.1098/rsos.230586"
+
+# ---------- Kitap bölümleri ----------
+
+- type: chapter
+  year: 2026
+  title: "Optical Scattering and Machine Learning for Microplastics Detection: Principles, System Design, and Future Directions"
+  authors: "S. Genc*"
+  venue: "Chapter 8 in T. D. Subash, B. Nakarmi, J. Ajayan (Eds.), Lasers and Their Applications to Digital Photonics and Microwave Photonics, CRC Press"
+  doi: "10.1201/9781003649519-8"
+
+# ---------- Konferans bildirileri ----------
+# Örnek (başındaki # işaretlerini kaldırıp doldurun):
+#
+# - type: conference
+#   year: 2026
+#   title: "Bildiri başlığı"
+#   authors: "S. Genc, ..."
+#   venue: "39th Annual Conference of the IEEE Photonics Society (IPC 2026), Denver, USA"
+#   doi: "10.1109/..."
