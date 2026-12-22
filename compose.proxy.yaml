@@ -1,0 +1,25 @@
+# TR: Siteyi harici nginx konteynerinin arkasına alan ek dosya. Site makinede
+#     hiçbir port açmaz; nginx'le paylaşılan Docker ağına katılır ve nginx ona
+#     servis adıyla ulaşır:
+#         proxy_pass http://opal-website:<WEB_CONTAINER_PORT>;
+#     Ağın önceden var olması gerekir; adı .env içindeki PROXY_NETWORK'ten gelir.
+#     Kullanım: docker compose -f compose.yaml -f compose.proxy.yaml up -d --build
+# EN: Overlay that puts the site behind the external nginx container. The site
+#     publishes no host port; it joins the Docker network shared with nginx,
+#     and nginx reaches it by service name:
+#         proxy_pass http://opal-website:<WEB_CONTAINER_PORT>;
+#     The network must already exist; its name comes from PROXY_NETWORK in .env.
+#     Usage: docker compose -f compose.yaml -f compose.proxy.yaml up -d --build
+
+services:
+  web:
+    ports: !reset []
+    networks:
+      proxy:
+        aliases:
+          - opal-website
+
+networks:
+  proxy:
+    external: true
+    name: ${PROXY_NETWORK:?PROXY_NETWORK is required / PROXY_NETWORK gerekli}

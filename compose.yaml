@@ -1,0 +1,37 @@
+# TR: OPAL web sitesini Docker'da tek başına çalıştırır: site yalnız bu
+#     makineden, parametrik bir porttan açılır. Harici nginx'in arkasına almak
+#     için bu dosyayla birlikte compose.proxy.yaml kullanılır.
+#     Bütün portlar ve sürümler .env dosyasından okunur (şablon: .env.example).
+#     Bu dosyada sır yoktur, sitenin çalışması için sır da gerekmez.
+# EN: Runs the OPAL website in Docker on its own: the site is reachable only
+#     from this machine, on a parametric port. To put it behind the external
+#     nginx, use compose.proxy.yaml together with this file.
+#     Every port and version comes from .env (template: .env.example).
+#     There are no secrets here, and the site needs none to run.
+
+name: opal-website
+
+services:
+  web:
+    build:
+      context: .
+      args:
+        NODE_IMAGE_TAG: ${NODE_IMAGE_TAG:-24-alpine}
+    image: opal-website:${IMAGE_TAG:-local}
+    environment:
+      PORT: ${WEB_CONTAINER_PORT:-8080}
+    ports:
+      # TR: Varsayılan olarak yalnız bu makineden erişilir (127.0.0.1).
+      # EN: Reachable only from this machine by default (127.0.0.1).
+      - "${WEB_BIND_ADDRESS:-127.0.0.1}:${WEB_HTTP_PORT:-18482}:${WEB_CONTAINER_PORT:-8080}"
+    restart: unless-stopped
+
+    # TR: Sıkılaştırma: kök dosya sistemi salt okunur, hiçbir Linux yetkisi
+    #     yok, süreç root değil. Sunucu diske yazmaz.
+    # EN: Hardening: read-only root filesystem, no Linux capabilities, non-root
+    #     process. The server never writes to disk.
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
