@@ -30,8 +30,8 @@ nav:
 
 hero:
   eyebrow:
-    tr: "Abdullah Gül Üniversitesi · Elektrik-Elektronik Mühendisliği"
-    en: "Abdullah Gül University · Electrical and Electronics Engineering"
+    tr: "Abdullah Gül Üniversitesi"
+    en: "Abdullah Gül University"
   title:
     tr: "Parçacıkları saçtıkları ışıktan okuyoruz."
     en: "Reading particles from the light they scatter."
