@@ -39,7 +39,7 @@ hero:
     tr: "OPAL, mikroparçacıkların boyutunu, malzemesini ve konsantrasyonunu belirleyen düşük maliyetli optik sistemler ve makine öğrenmesi yöntemleri geliştirir. Odak noktamız su ve havadaki mikroplastikler."
     en: "OPAL develops low-cost optical systems and machine learning methods that estimate the size, material and concentration of microparticles, with a focus on microplastics in water and air."
   primary_button: { tr: "Araştırmalarımızı keşfedin", en: "Explore our research" }
-  secondary_button: { tr: "Laboratuvara katılın", en: "Join the lab" }
+  secondary_button: { tr: "Ekibimize katılın", en: "Join the lab" }
   slide_label: { tr: ". slaytı göster", en: "Show slide " }
 
 research:
