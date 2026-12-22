@@ -34,7 +34,10 @@
 
 <header class="site-header">
   <nav class="nav container">
-    <a class="nav-logo" href="#top"><img src="{{ root }}assets/img/opal-logo-white.png" alt="{{ site.name }}, {{ site.full_name }}"></a>
+    <div class="nav-brand">
+      <a class="nav-agu" href="https://www.agu.edu.tr" rel="noopener"><img src="{{ root }}assets/img/agu-logo-white.svg" alt="{{ t.footer.university | t(lang) }}" width="119" height="180"></a>
+      <a class="nav-logo" href="#top"><img src="{{ root }}assets/img/opal-logo-white.png" alt="{{ site.name }}, {{ site.full_name }}"></a>
+    </div>
     <div class="nav-links">
       <a href="#research">{{ t.nav.research | t(lang) }}</a>
       <a href="#team">{{ t.nav.team | t(lang) }}</a>
