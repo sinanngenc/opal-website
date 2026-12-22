@@ -24,9 +24,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="{{ root }}assets/favicon.png">
 <link rel="apple-touch-icon" href="{{ root }}assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&amp;display=swap" rel="stylesheet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="preload" href="{{ root }}assets/fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ root }}assets/fonts/source-serif-4-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ root }}assets/style.css?v={{ build.v }}">
 </head>
 <body>
@@ -162,7 +163,7 @@
     <p class="eyebrow">{{ t.publications.eyebrow | t(lang) }}</p>
     <h2 class="section-title">{{ t.publications.title | t(lang) }}</h2>
   </div>
-    {%- set sorted = publications | byYearDesc %}
+  {%- set sorted = publications | byYearDesc %}
   {%- for g in t.publications.groups %}
   {%- set items = sorted | ofType(g.type) %}
   {%- if items | length %}
@@ -208,7 +209,7 @@
     </div>
     <div class="footer-col">
       <h3>{{ t.footer.address_title | t(lang) }}</h3>
-      <p>{{ t.footer.address | t(lang) | safe }}</p>
+      <p>{%- for line in t.footer.address | t(lang) %}{{ line }}{% if not loop.last %}<br>{% endif %}{% endfor %}</p>
     </div>
     <div class="footer-col">
       <h3>{{ t.footer.elsewhere | t(lang) }}</h3>
@@ -218,23 +219,6 @@
   <div class="footer-bottom container">© {{ build.year }} {{ site.name }}, {{ site.full_name }} · {{ t.footer.university | t(lang) }}</div>
 </footer>
 
-<script>
-(function () {
-  var root = document.querySelector('[data-carousel]');
-  if (!root) return;
-  var slides = root.querySelectorAll('[data-slide]');
-  var dots = root.querySelectorAll('[data-dot]');
-  var i = 0, timer = null;
-  function show(n) {
-    i = n;
-    slides.forEach(function (el, k) { el.classList.toggle('is-active', k === n); });
-    dots.forEach(function (d, k) { d.setAttribute('aria-current', k === n ? 'true' : 'false'); });
-  }
-  function start() { clearInterval(timer); timer = setInterval(function () { show((i + 1) % slides.length); }, 5000); }
-  dots.forEach(function (d) { d.addEventListener('click', function () { show(+d.getAttribute('data-dot')); start(); }); });
-  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduce && slides.length > 1) start();
-})();
-</script>
+<script src="{{ root }}assets/main.js?v={{ build.v }}" defer></script>
 </body>
 </html>

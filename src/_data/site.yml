@@ -87,7 +87,7 @@ footer:
   lab: { tr: "Laboratuvar", en: "Lab" }
   address_title: { tr: "Adres", en: "Address" }
   address:
-    tr: "Elektrik-Elektronik Mühendisliği Bölümü<br>Abdullah Gül Üniversitesi, Kayseri, Türkiye"
-    en: "Department of Electrical and Electronics Engineering<br>Abdullah Gül University, Kayseri, Türkiye"
+    tr: ["Elektrik-Elektronik Mühendisliği Bölümü", "Abdullah Gül Üniversitesi, Kayseri, Türkiye"]
+    en: ["Department of Electrical and Electronics Engineering", "Abdullah Gül University, Kayseri, Türkiye"]
   elsewhere: { tr: "Diğer profiller", en: "Elsewhere" }
   university: { tr: "Abdullah Gül Üniversitesi", en: "Abdullah Gül University" }
