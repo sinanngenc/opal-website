@@ -1,0 +1,17 @@
+.git
+.gitignore
+.github
+node_modules
+_site
+.env
+.env.*
+**/.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+Dockerfile
+compose*.yaml
+.dockerignore
+README.md
