@@ -49,7 +49,7 @@
   title: "(10) Spectral Generalization of multi-output regressors for inverse particle characterization from optical scattering descriptors"
   authors: "S. Genc*"
   venue: "Gazi University Journal of Science Part A: Engineering and Innovation (Accepted)"
-  # doi: "10.54287/gujsa.2019200"   # CV'deki DOI; çözümlendiği doğrulanamadı, aktifleştirmeden önce kontrol edin
+  doi: "10.54287/gujsa.2019200" 
 
 - type: article
   year: 2026
